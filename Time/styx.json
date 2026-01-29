@@ -1,0 +1,8 @@
+{
+    "name": "Time",
+    "entry": "index.html",
+    "width": 1200,
+    "height": 400,
+    "position": "center",
+    "doShow": true
+}

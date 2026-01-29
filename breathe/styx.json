@@ -1,0 +1,9 @@
+{
+    "name": "Breathe",
+    "entry": "index.html",
+    "width": 280,
+    "height": 160,
+    "position": "bottomRight",
+    "x": -40, "y": -40,
+    "allowTerminal": true
+}

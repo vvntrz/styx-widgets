@@ -1,0 +1,10 @@
+{
+    "name": "Vector Network",
+    "entry": "index.html",
+    "width": 1920,
+    "height": 1080,
+    "position": "topLeft",
+    "x": 0,
+    "y": 0,
+    "doShow": true
+}
